@@ -50,9 +50,6 @@ The dataset (`ola_bookings_data.csv`) contains the following fields:
 - `Ride_Distance` - distance traveled (km)
 - `Driver_Ratings` / `Customer_Rating` - ratings out of 5
 
-## Tools & Skills
-Power BI · DAX · Data Modeling · SQL · Excel · KPI Dashboard Design · Ride-Sharing / Transportation Analytics · Business Intelligence
-
 **Screenshots**
 <img width="1920" height="1080" alt="dashboard-vehicle type" src="https://github.com/user-attachments/assets/6e52dfe1-7025-4abc-a9f3-477c09f1bf94" />
 <img width="1920" height="1080" alt="dashboard-Revenue (2)" src="https://github.com/user-attachments/assets/85503843-221e-46b4-bd1d-04db099110d5" />
